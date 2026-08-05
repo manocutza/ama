@@ -64,4 +64,5 @@ scripts/              สคริปต์ช่วยรัน/สรุปผ
 - [x] ยืนยันว่าไม่มีไฟล์ `.set` (ใช้ default + Risk 1%)
 - [x] อัปโหลด EA → `eas/mt5/Rabbitturbo ultimate final.ex5`
 - [x] ระบุ leverage / account type: **1:500 / Standard**
-- [ ] รันแบคเทส M15 M30 H1 (2 ปี, ทุน 10,000, Risk 1%)
+- [x] Smoke backtest H1/M30/M15 บน `XAUUSD_DK` ช่วง 2024.08.05–2024.10.25
+- [ ] แบคเทสครบ 2 ปีบนประวัติที่เพียงพอ (และ/หรือสัญลักษณ์โบรกจริง)
