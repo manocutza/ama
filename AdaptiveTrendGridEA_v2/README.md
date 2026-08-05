@@ -18,6 +18,21 @@ Modular MT5 Expert Advisor — BUY/SELL mirror grid with trend filters, ATR-adap
 2. Open MetaEditor → compile `AdaptiveTrendGridEA_v2.mq5` (F7).
 3. Attach to chart, or load a preset from `Presets/`.
 
+## Compile on Linux (headless, CI / Cloud Agent)
+
+MetaTrader 5 / MetaEditor are Windows tools, so on Linux they run through Wine.
+The Cursor Cloud Agent environment (`.cursor/environment.json` → `.cursor/install.sh`)
+installs Wine (staging) + MetaTrader 5 and the MQL5 standard library automatically.
+Once set up, compile the EA from the repository root with:
+
+```
+scripts/compile-ea.sh                    # compile the main EA
+scripts/compile-ea.sh path/to/File.mq5   # compile a specific source file
+```
+
+The script prints the MetaEditor compile log and exits non-zero on errors, so it
+doubles as a CI check. See `.cursor/install.sh` for the underlying setup.
+
 ```
 AdaptiveTrendGridEA_v2/
 ├── AdaptiveTrendGridEA_v2.mq5      # Main EA

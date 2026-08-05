@@ -1,0 +1,3 @@
+# MQL5 build artifacts (produced by scripts/compile-ea.sh)
+*.ex5
+*.log
