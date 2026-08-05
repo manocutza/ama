@@ -1,70 +1,57 @@
 # 06 — สร้าง repo ทีละขั้นตอน (สำหรับเจ้าของโปรเจกต์)
 
-ทำตามลำดับนี้ ไม่ต้องทำทุกอย่างวันเดียว
-
-## ขั้น 1 — ล็อกเป้าหมายรอบแรก
-
-เขียนให้ชัด 1 บล็อก:
+## ขั้น 1 — ล็อกเป้าหมายรอบแรก ✅
 
 ```text
+Run ID: R01
 EA: Rabbitturbo Ultimate Final
-Symbol: XAU (ชื่อโบรกจริงยังไม่รู้)
+Platform: MT5
+Broker: PU Prime
+Symbol: XAUUSD.sc
 TF: M15, M30, H1
 Period: 2 years
-MM: Percent
+MM: Percent 1%
 Deposit: 10000
+Inputs: EA default + Risk 1% (no .set)
 ```
 
-สถานะตอนนี้: **ทำแล้วใน README**
+## ขั้น 2 — ตั้งกฎเกณฑ์ / เงื่อนไข / ข้อห้าม ✅
 
-## ขั้น 2 — ตั้งกฎเกณฑ์ / เงื่อนไข / ข้อห้าม
-
-อ่านและยอมรับ:
-
-1. `docs/01-rules.md`
-2. `docs/02-conditions.md`
-3. `docs/03-prohibitions.md`
-4. `docs/05-required-assets.md`
-
-สถานะตอนนี้: **โครงเอกสารพร้อมแล้ว**
+ยืนยันแล้ว: ใช้ตาม `docs/01-rules.md` / `02-conditions.md` / `03-prohibitions.md` โดยไม่แก้
 
 ## ขั้น 3 — ใส่ของจำเป็นลงโฟลเดอร์
 
-| ลำดับ | ของที่ต้องใส่ | โฟลเดอร์ |
-|------|----------------|----------|
-| 3.1 | ไฟล์ EA | `eas/mt5/` หรือ `eas/mt4/` |
-| 3.2 | ไฟล์ `.set` | `sets/` |
-| 3.3 | โน้ตพารามิเตอร์ | คัดลอกจาก `templates/set-notes-template.md` |
-| 3.4 | กรอก preflight | คัดลอกจาก `templates/preflight-checklist.md` |
+| ลำดับ | ของที่ต้องใส่ | สถานะ |
+|------|----------------|--------|
+| 3.1 | ไฟล์ EA → `eas/mt5/` | **ยังขาด** |
+| 3.2 | ไฟล์ `.set` | ไม่บังคับ — ใช้ `sets/r01-default-inputs.md` |
+| 3.3 | โน้ตพารามิเตอร์ | ✅ มีแล้ว |
+| 3.4 | Preflight | ✅ `reports/preflight_r01.md` |
 
-ยังห้ามรันแบคเทสถ้าข้อ 3.1–3.2 ไม่ครบ
+ยังห้ามรันแบคเทสถ้าข้อ **3.1** ไม่ครบ
 
 ## ขั้น 4 — เติมช่องว่างที่ยังขาด
 
-ตอบให้ครบ:
-
-1. MT4 หรือ MT5?
-2. Risk % เท่าไหร่?
-3. สัญลักษณ์โบรกคืออะไร?
-4. Leverage / account type?
-5. ช่วงวันที่ From–To  Exact?
+| ข้อ | สถานะ |
+|-----|--------|
+| MT5 | ✅ |
+| Risk 1% | ✅ |
+| Symbol `XAUUSD.sc` | ✅ |
+| Broker PU Prime | ✅ |
+| Leverage / account type | ยังไม่ระบุ |
+| From–To Exact 2 ปี | ล็อกตอนรัน |
 
 ## ขั้น 5 — รันแบคเทสตามโปรโตคอล
 
-ทำตาม `docs/04-backtest-protocol.md`
-
+รอไฟล์ EA ก่อน แล้วทำตาม `docs/04-backtest-protocol.md`  
 ลำดับแนะนำ: H1 → M30 → M15
 
 ## ขั้น 6 — สรุปผลและตัดสินใจ
 
 1. กรอก `templates/report-template.md` ต่อ TF
-2. สร้าง `reports/summary-2y.md`
-3. เลือก action: baseline / ปรับ Risk / ปรับ set
+2. สร้าง `reports/summary-r01-2y.md`
+3. เลือก action: baseline / ปรับ Risk / ปรับ inputs
 
-## คำถามที่ต้องตอบก่อนไปขั้น 3
+## ของที่ต้องส่งเข้ามาก่อนไปขั้น 5
 
-ส่งกลับมาในแชทได้เลย:
-
-1. แพลตฟอร์ม: MT4 หรือ MT5
-2. Risk % ที่ต้องการ
-3. จะอัปโหลดไฟล์ EA เข้า repo นี้เมื่อไหร่
+อัปโหลดไฟล์ EA (`.ex5` หรือ `.mq5`) ไปที่ `eas/mt5/`

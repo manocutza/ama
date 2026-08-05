@@ -4,21 +4,23 @@
 
 | รายการ | ค่า |
 |--------|-----|
+| Run ID | R01 |
 | EA | Rabbitturbo Ultimate Final |
 | File | |
-| Platform | |
-| Symbol | |
+| Platform | MT5 |
+| Broker | PU Prime |
+| Symbol | XAUUSD.sc |
 | Timeframe | |
 | From | |
 | To | |
 | Deposit | 10000 USD |
 | Lot mode | Percent |
-| Risk % | |
+| Risk % | 1 |
 | Leverage | |
 | Model | |
 | Spread | |
 | Commission | |
-| Set file | |
+| Set file | none (default + Risk 1%) |
 | Report artifact | |
 
 ## Results (Fact)

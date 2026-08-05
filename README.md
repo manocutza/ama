@@ -1,25 +1,39 @@
 # AMA — EA Backtest Lab
 
-Repo สำหรับกำหนดกฎเกณฑ์ เงื่อนไข ข้อห้าม และเก็บผลแบคเทส EA อย่างเป็นระบบ  
-เป้าหมายแรก: **Rabbitturbo Ultimate Final × XAU × M15/M30/H1 × 2 ปี × Percent lot × ทุน 10,000**
+Repo สำหรับกำหนดกฎเกณฑ์ เงื่อนไข ข้อห้าม และเก็บผลแบคเทส EA อย่างเป็นระบบ
+
+## Run Profile R01 (ล็อกแล้ว)
+
+| รายการ | ค่า |
+|--------|-----|
+| EA | Rabbitturbo Ultimate Final |
+| Platform | MT5 |
+| Broker | PU Prime |
+| Symbol | `XAUUSD.sc` |
+| TF | M15 / M30 / H1 |
+| Period | 2 ปี |
+| Deposit | 10,000 USD |
+| Lot | Percent **1%** |
+| Inputs | ไม่มี `.set` → EA default + Risk 1% |
+| Profile doc | [docs/07-run-profile-r01.md](docs/07-run-profile-r01.md) |
 
 ## ขั้นตอนใช้งาน (ทีละขั้น)
 
-1. อ่านกฎทั้งหมดใน [`docs/`](docs/)
-2. กรอก [`templates/preflight-checklist.md`](templates/preflight-checklist.md) ให้ครบ
-3. วางไฟล์ EA ใน `eas/mt4/` หรือ `eas/mt5/`
-4. วางไฟล์ `.set` ใน `sets/`
-5. ใส่ข้อมูลราคาใน `data/xauusd/` (หรือระบุแหล่งข้อมูล)
+1. อ่านกฎทั้งหมดใน [`docs/`](docs/) — **ยืนยันใช้ตามนั้นแล้ว**
+2. กรอก preflight — ดู [`reports/preflight_r01.md`](reports/preflight_r01.md)
+3. วางไฟล์ EA ใน `eas/mt5/`
+4. ตั้ง Inputs ตาม [`sets/r01-default-inputs.md`](sets/r01-default-inputs.md) (ไม่มี `.set` ก็ได้ แต่แนะนำเซฟ `.set` หลังตั้งครั้งแรก)
+5. โหลดประวัติ `XAUUSD.sc` จาก PU Prime ช่วง 2 ปี
 6. รันแบคเทสตาม [`docs/04-backtest-protocol.md`](docs/04-backtest-protocol.md)
 7. บันทึกผลใน `reports/<timeframe>/` ด้วย [`templates/report-template.md`](templates/report-template.md)
 
 ## โครงสร้างโฟลเดอร์
 
 ```text
-docs/                 กฎ เงื่อนไข ข้อห้าม สิ่งจำเป็น โปรโตคอลแบคเทส
+docs/                 กฎ เงื่อนไข ข้อห้าม สิ่งจำเป็น โปรโตคอล / run profile
 templates/            แบบฟอร์ม checklist / set notes / report
-eas/mt4|mt5/          ไฟล์ EA (.ex4/.mq4 หรือ .ex5/.mq5)
-sets/                 ไฟล์พารามิเตอร์ .set
+eas/mt5/              ไฟล์ EA MT5 (.ex5/.mq5)
+sets/                 โน้ตอินพุต หรือไฟล์ .set (ถ้าเซฟได้ทีหลัง)
 data/xauusd/          ข้อมูลราคาย้อนหลัง
 reports/m15|m30|h1/   รายงานผลแยกตาม TF
 scripts/              สคริปต์ช่วยรัน/สรุปผล (เพิ่มทีหลัง)
@@ -35,10 +49,14 @@ scripts/              สคริปต์ช่วยรัน/สรุปผ
 | [docs/03-prohibitions.md](docs/03-prohibitions.md) | ข้อห้าม |
 | [docs/04-backtest-protocol.md](docs/04-backtest-protocol.md) | วิธีรันแบคเทสมาตรฐาน |
 | [docs/05-required-assets.md](docs/05-required-assets.md) | สิ่งจำเป็นที่ต้องมี |
+| [docs/06-step-by-step-setup.md](docs/06-step-by-step-setup.md) | สร้างและใช้งานทีละขั้น |
+| [docs/07-run-profile-r01.md](docs/07-run-profile-r01.md) | สเปกรอบ R01 ที่ล็อกแล้ว |
 
 ## สถานะปัจจุบัน
 
 - [x] สร้างโครง repo + กฎเกณฑ์
-- [ ] อัปโหลด EA Rabbitturbo Ultimate Final
-- [ ] ระบุ Risk % / สัญลักษณ์โบรก / MT4 หรือ MT5
-- [ ] รันแบคเทส XAU M15 M30 H1 (2 ปี, ทุน 10,000, Percent)
+- [x] ยืนยันกฎตาม docs โดยไม่แก้
+- [x] ล็อกสเปก: MT5 / Risk 1% / `XAUUSD.sc` / PU Prime
+- [x] ยืนยันว่าไม่มีไฟล์ `.set` (ใช้ default + Risk 1%)
+- [ ] อัปโหลด EA Rabbitturbo Ultimate Final ไปที่ `eas/mt5/`
+- [ ] รันแบคเทส M15 M30 H1 (2 ปี, ทุน 10,000, Risk 1%)
