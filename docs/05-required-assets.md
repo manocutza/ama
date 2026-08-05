@@ -20,8 +20,8 @@
 | สัญลักษณ์โบรกจริง | **`XAUUSD.sc`** |
 | Broker | **PU Prime** |
 | Risk % | **1%** |
-| Leverage | ยังไม่ระบุ |
-| Account type | ยังไม่ระบุ |
+| Leverage | **1:500** |
+| Account type | **Standard** |
 | Spread / commission | ยังไม่ระบุ |
 | ช่วงวันที่ 2 ปี Exact | ล็อกตอนรัน |
 
@@ -46,4 +46,4 @@
 - Optimization หลายพันรอบ
 - Live trading / VPS
 
-ขั้นถัดไป: ระบุ **leverage / account type** แล้วรันแบคเทสใน MT5 ตามโปรโตคอล
+ขั้นถัดไป: รันแบคเทสใน MT5 ตาม `docs/04-backtest-protocol.md` และ `docs/08-mt5-runbook-r01.md`

@@ -14,8 +14,11 @@ Repo สำหรับกำหนดกฎเกณฑ์ เงื่อน�
 | Period | 2 ปี |
 | Deposit | 10,000 USD |
 | Lot | Percent **1%** |
+| Leverage | **1:500** |
+| Account type | **Standard** |
 | Inputs | ไม่มี `.set` → EA default + Risk 1% |
 | Profile doc | [docs/07-run-profile-r01.md](docs/07-run-profile-r01.md) |
+| Runbook | [docs/08-mt5-runbook-r01.md](docs/08-mt5-runbook-r01.md) |
 
 ## ขั้นตอนใช้งาน (ทีละขั้น)
 
@@ -24,7 +27,7 @@ Repo สำหรับกำหนดกฎเกณฑ์ เงื่อน�
 3. วางไฟล์ EA ใน `eas/mt5/`
 4. ตั้ง Inputs ตาม [`sets/r01-default-inputs.md`](sets/r01-default-inputs.md) (ไม่มี `.set` ก็ได้ แต่แนะนำเซฟ `.set` หลังตั้งครั้งแรก)
 5. โหลดประวัติ `XAUUSD.sc` จาก PU Prime ช่วง 2 ปี
-6. รันแบคเทสตาม [`docs/04-backtest-protocol.md`](docs/04-backtest-protocol.md)
+6. รันแบคเทสตาม [`docs/08-mt5-runbook-r01.md`](docs/08-mt5-runbook-r01.md)
 7. บันทึกผลใน `reports/<timeframe>/` ด้วย [`templates/report-template.md`](templates/report-template.md)
 
 ## โครงสร้างโฟลเดอร์
@@ -51,6 +54,7 @@ scripts/              สคริปต์ช่วยรัน/สรุปผ
 | [docs/05-required-assets.md](docs/05-required-assets.md) | สิ่งจำเป็นที่ต้องมี |
 | [docs/06-step-by-step-setup.md](docs/06-step-by-step-setup.md) | สร้างและใช้งานทีละขั้น |
 | [docs/07-run-profile-r01.md](docs/07-run-profile-r01.md) | สเปกรอบ R01 ที่ล็อกแล้ว |
+| [docs/08-mt5-runbook-r01.md](docs/08-mt5-runbook-r01.md) | คู่มือกดรันใน MT5 |
 
 ## สถานะปัจจุบัน
 
@@ -59,5 +63,5 @@ scripts/              สคริปต์ช่วยรัน/สรุปผ
 - [x] ล็อกสเปก: MT5 / Risk 1% / `XAUUSD.sc` / PU Prime
 - [x] ยืนยันว่าไม่มีไฟล์ `.set` (ใช้ default + Risk 1%)
 - [x] อัปโหลด EA → `eas/mt5/Rabbitturbo ultimate final.ex5`
-- [ ] ระบุ leverage / account type ของ PU Prime
+- [x] ระบุ leverage / account type: **1:500 / Standard**
 - [ ] รันแบคเทส M15 M30 H1 (2 ปี, ทุน 10,000, Risk 1%)

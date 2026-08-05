@@ -20,7 +20,8 @@ To:
 Deposit: 10000 USD
 Lot mode: Percent
 Risk %: 1
-Leverage:
+Leverage: 1:500
+Account type: Standard
 Spread model:
 Commission:
 Swap: yes/no

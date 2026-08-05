@@ -24,8 +24,8 @@
 | Symbol | `XAUUSD.sc` |
 | Initial deposit | 10,000 |
 | Currency | USD |
-| Leverage | ระบุจริงจากบัญชี PU Prime ก่อนรัน |
-| Account type | ระบุ (เช่น Standard / Raw / ECN) ก่อนรัน |
+| Leverage | **1:500** |
+| Account type | **Standard** |
 
 ## C4. ช่วงเวลาและข้อมูลราคา
 

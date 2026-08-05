@@ -15,8 +15,8 @@
 - Deposit: 10000
 - Lot mode: Percent
 - Risk %: **1**
-- Leverage: _(ยังไม่ระบุ)_
-- Broker / account type: PU Prime / _(ยังไม่ระบุประเภทบัญชี)_
+- Leverage: **1:500**
+- Broker / account type: PU Prime / **Standard**
 
 ## 2) ไฟล์ใน repo
 
@@ -42,4 +42,5 @@
 
 - ผู้เตรียม: Forex Hunter2018
 - วันที่: 2026-08-05
-- สถานะ: [ ] พร้อมรัน  [x] ยังไม่พร้อม — เหตุผล: รอ leverage/account type + โหลดประวัติ `XAUUSD.sc` ช่วง 2 ปี ใน MT5
+- สถานะ: [x] พร้อมตั้งค่าใน MT5  [ ] ยังไม่พร้อม
+- เหตุผลที่ยังไม่จบรัน: ต้องเปิด MT5 Strategy Tester โหลดประวัติ `XAUUSD.sc` ช่วง 2 ปี แล้วกด Start

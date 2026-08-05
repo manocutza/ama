@@ -13,6 +13,8 @@
 | Risk % | 1 | ค่าเดียวที่บังคับแก้จาก default |
 | Symbol | XAUUSD.sc | PU Prime |
 | Platform | MT5 | |
+| Leverage | 1:500 | ตั้งใน Tester / บัญชี |
+| Account type | Standard | PU Prime |
 | อินพุตอื่นทั้งหมด | EA default | ห้ามสุ่มแก้ตอนเทียบ M15/M30/H1 |
 
 ## สิ่งที่ห้ามแก้ตอนเทียบ TF

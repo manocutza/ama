@@ -12,6 +12,8 @@ TF: M15, M30, H1
 Period: 2 years
 MM: Percent 1%
 Deposit: 10000
+Leverage: 1:500
+Account type: Standard
 Inputs: EA default + Risk 1% (no .set)
 ```
 
@@ -38,7 +40,7 @@ Inputs: EA default + Risk 1% (no .set)
 | Risk 1% | ✅ |
 | Symbol `XAUUSD.sc` | ✅ |
 | Broker PU Prime | ✅ |
-| Leverage / account type | ยังไม่ระบุ |
+| Leverage / account type | ✅ 1:500 / Standard |
 | From–To Exact 2 ปี | ล็อกตอนรัน |
 
 ## ขั้น 5 — รันแบคเทสตามโปรโตคอล
@@ -52,8 +54,6 @@ Inputs: EA default + Risk 1% (no .set)
 2. สร้าง `reports/summary-r01-2y.md`
 3. เลือก action: baseline / ปรับ Risk / ปรับ inputs
 
-## ของที่ควรส่งก่อนไปขั้น 5
+## ขั้น 5 พร้อมเริ่ม
 
-1. Leverage ของบัญชี PU Prime (เช่น 1:100 / 1:500)
-2. ประเภทบัญชี (เช่น Standard / Raw / ECN)
-3. (ถ้าดูได้) ชื่ออินพุต Risk ใน EA ว่าเรียกว่าอะไร
+สเปกบัญชีครบแล้ว → เปิด MT5 แล้วทำตาม `docs/08-mt5-runbook-r01.md`

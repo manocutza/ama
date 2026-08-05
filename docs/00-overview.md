@@ -21,6 +21,8 @@
 | ช่วงเวลา | ย้อนหลัง 2 ปี |
 | ทุนเริ่มต้น | 10,000 |
 | การคำนวณ lot | Percent **1%** |
+| Leverage | **1:500** |
+| Account type | **Standard** |
 | Inputs | ไม่มี `.set` → EA default + Risk 1% |
 | สกุลเงินบัญชี | USD |
 | รายละเอียด | [07-run-profile-r01.md](07-run-profile-r01.md) |

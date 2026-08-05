@@ -16,6 +16,8 @@
 | Deposit | 10,000 USD |
 | Lot mode | Percent |
 | Risk | **1%** |
+| Leverage | **1:500** |
+| Account type | **Standard** |
 | Inputs file | **ไม่มี `.set`** → ใช้ค่าเริ่มต้นของ EA + ตั้ง Risk = 1% ด้วยมือ |
 | Rules | ใช้ตาม `docs/01-03` โดยไม่แก้ |
 
@@ -37,6 +39,6 @@
 
 ## ยังขาดก่อนกด Start
 
-- [ ] From–To วันที่จริงของช่วง 2 ปี
-- [ ] Leverage / account type ของบัญชี PU Prime ที่จะเทส
+- [ ] From–To วันที่จริงของช่วง 2 ปี (ล็อกตอนเปิด Tester)
+- [ ] โหลดประวัติ `XAUUSD.sc` จาก PU Prime ครบช่วง
 - [ ] ยืนยันชื่ออินพุต Risk ใน EA (เพราะแต่ละ EA เรียกไม่เหมือนกัน)
