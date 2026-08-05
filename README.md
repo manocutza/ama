@@ -58,5 +58,6 @@ scripts/              สคริปต์ช่วยรัน/สรุปผ
 - [x] ยืนยันกฎตาม docs โดยไม่แก้
 - [x] ล็อกสเปก: MT5 / Risk 1% / `XAUUSD.sc` / PU Prime
 - [x] ยืนยันว่าไม่มีไฟล์ `.set` (ใช้ default + Risk 1%)
-- [ ] อัปโหลด EA Rabbitturbo Ultimate Final ไปที่ `eas/mt5/`
+- [x] อัปโหลด EA → `eas/mt5/Rabbitturbo ultimate final.ex5`
+- [ ] ระบุ leverage / account type ของ PU Prime
 - [ ] รันแบคเทส M15 M30 H1 (2 ปี, ทุน 10,000, Risk 1%)

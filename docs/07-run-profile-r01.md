@@ -30,9 +30,13 @@
    ชื่อแนะนำ: `sets/r01_rabbitturbo_xauusd-sc_risk1.set`  
    เพื่อให้รันซ้ำได้ตรงกันทุก TF
 
+## ไฟล์ EA
+
+- Path: `eas/mt5/Rabbitturbo ultimate final.ex5`
+- Size: ~84 KB
+
 ## ยังขาดก่อนกด Start
 
-- [ ] ไฟล์ EA `.ex5` หรือ `.mq5` ใน `eas/mt5/`
 - [ ] From–To วันที่จริงของช่วง 2 ปี
 - [ ] Leverage / account type ของบัญชี PU Prime ที่จะเทส
 - [ ] ยืนยันชื่ออินพุต Risk ใน EA (เพราะแต่ละ EA เรียกไม่เหมือนกัน)

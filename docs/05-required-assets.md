@@ -6,7 +6,7 @@
 
 | รายการ | สถานะ R01 | วางที่ |
 |--------|-----------|--------|
-| EA binary หรือ source (`.ex5` / `.mq5`) | **ยังขาด** | `eas/mt5/` |
+| EA binary หรือ source (`.ex5` / `.mq5`) | ✅ `Rabbitturbo ultimate final.ex5` | `eas/mt5/` |
 | ไฟล์ `.set` | ไม่บังคับรอบนี้ | ถ้าเซฟได้ → `sets/` |
 | โน้ตอินพุตเมื่อไม่มี `.set` | มีแล้ว | `sets/r01-default-inputs.md` |
 | Preflight ที่กรอกแล้ว | มีแล้ว (รอ EA) | `reports/preflight_r01.md` |
@@ -46,4 +46,4 @@
 - Optimization หลายพันรอบ
 - Live trading / VPS
 
-ขั้นถัดไปที่บล็อกอยู่: **อัปโหลด EA ไป `eas/mt5/`**
+ขั้นถัดไป: ระบุ **leverage / account type** แล้วรันแบคเทสใน MT5 ตามโปรโตคอล

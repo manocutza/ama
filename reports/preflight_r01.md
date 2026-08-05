@@ -5,7 +5,7 @@
 ## 1) ตัวตนรอบทดสอบ
 
 - EA name: Rabbitturbo Ultimate Final
-- EA file name: _(ยังไม่อัปโหลด)_
+- EA file name: `Rabbitturbo ultimate final.ex5`
 - Platform: [x] MT5
 - Symbol: `XAUUSD.sc`
 - Broker: PU Prime
@@ -20,7 +20,7 @@
 
 ## 2) ไฟล์ใน repo
 
-- [ ] EA อยู่ใน `eas/mt5/`
+- [x] EA อยู่ใน `eas/mt5/Rabbitturbo ultimate final.ex5`
 - [x] ไม่มี `.set` — ใช้ `sets/r01-default-inputs.md` แทน
 - [x] อ่าน `docs/01-rules.md` แล้ว (ยอมรับตามนั้น)
 - [x] อ่าน `docs/03-prohibitions.md` แล้ว (ยอมรับตามนั้น)
@@ -42,4 +42,4 @@
 
 - ผู้เตรียม: Forex Hunter2018
 - วันที่: 2026-08-05
-- สถานะ: [ ] พร้อมรัน  [x] ยังไม่พร้อม — เหตุผล: ยังไม่มีไฟล์ EA ใน `eas/mt5/`
+- สถานะ: [ ] พร้อมรัน  [x] ยังไม่พร้อม — เหตุผล: รอ leverage/account type + โหลดประวัติ `XAUUSD.sc` ช่วง 2 ปี ใน MT5

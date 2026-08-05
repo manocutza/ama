@@ -4,9 +4,9 @@
 
 ## C1. ไฟล์ EA พร้อม
 
-- [ ] มีไฟล์ EA ใน `eas/mt5/` (รอบ R01 ใช้ MT5 เท่านั้น)
-- [ ] รู้ว่า compile แล้วใช้ได้บน MT5
-- [ ] รู้ชื่อ Exact ของ EA ใน Navigator
+- [x] มีไฟล์ EA ใน `eas/mt5/Rabbitturbo ultimate final.ex5`
+- [ ] ยืนยันว่าโหลดใน MT5 Strategy Tester ได้
+- [x] ชื่อไฟล์ Exact: `Rabbitturbo ultimate final.ex5`
 
 ## C2. พารามิเตอร์ Percent พร้อม
 
