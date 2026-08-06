@@ -1,0 +1,35 @@
+# Secrets / local credentials
+.env
+.env.*
+*.pwd
+*.tok
+secrets/
+credentials/
+
+# Broker / terminal local dumps
+*.log
+*.pyc
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large raw dumps (keep small samples only unless intentional)
+data/**/*.zip
+data/**/*.csv.gz
+data/**/raw/
+
+# Compiled junk accidentally dropped in root
+*.ex4
+*.ex5
+*.mq4
+*.mq5
+
+# Allow EA files only inside eas/
+!eas/**/*.ex4
+!eas/**/*.ex5
+!eas/**/*.mq4
+!eas/**/*.mq5
